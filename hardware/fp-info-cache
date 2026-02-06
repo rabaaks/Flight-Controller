@@ -1,4 +1,4 @@
-26792097943192586
+26804487239739233
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -69110,6 +69110,27 @@ THT
 0
 4
 2
+JST_models
+JST_ZH_B3B-ZR_1x03_P1.50mm_Vertical
+JST ZH series connector, B3B-ZR (http://www.jst-mfg.com/product/pdf/eng/eZH.pdf), generated with kicad-footprint-generator
+connector JST ZH vertical
+0
+3
+3
+JST_models
+JST_ZH_B4B-ZR_1x04_P1.50mm_Vertical
+JST ZH series connector, B4B-ZR (http://www.jst-mfg.com/product/pdf/eng/eZH.pdf), generated with kicad-footprint-generator
+connector JST ZH vertical
+0
+4
+4
+JST_models
+JST_ZH_B10B-ZR_1x10_P1.50mm_Vertical
+JST ZH series connector, B10B-ZR (http://www.jst-mfg.com/product/pdf/eng/eZH.pdf), generated with kicad-footprint-generator
+connector JST ZH vertical
+0
+10
+10
 Jumper
 Jumper_Harwin_S1621_P10.9mm
 Harwin SMD jumper link, 12.3x2.3mm, 1.8mm height, 10.9mm pad pitch, https://cdn.harwin.com/pdfs/S1621R.pdf
@@ -106372,7 +106393,35 @@ COMM-SMD_L22.2-W19.0-P2.54_TX5823
 11
 11
 lcsc
+CONN-TH_10P-P1.50_HCTL_HC-ZH1.5-10A
+
+
+0
+10
+10
+lcsc
 CONN-TH_XT30PW-M
+
+
+0
+4
+4
+lcsc
+CONN-TH_XT30UPB-M
+
+
+0
+2
+2
+lcsc
+CONN-TH_ZH1.5-3A_C2829733
+
+
+0
+3
+3
+lcsc
+CONN-TH_ZH1.5-4A_C2829734
 
 
 0
